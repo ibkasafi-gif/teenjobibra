@@ -1,0 +1,142 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background: #eaf8f0;
+    color: #b08c4f;
+    padding: 25px;
+    text-align: center;
+    font-size: 1.8em;
+    font-weight: bold;
+    border-bottom: 2px solid #d4af37;
+    animation: slideDown 0.8s ease-out;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+main {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(160, 160, 160, 0.1);
+    border: 2px solid #d4af37;
+    animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+section { margin-bottom: 25px; }
+
+h2 {
+    color: #4f956c;
+    border-bottom: 1px solid #d4af37;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+input {
+    padding: 12px;
+    margin: 6px 0;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    font-size: 1em;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #4f956c;
+    box-shadow: 0 0 8px rgba(160, 216, 176, 0.5);
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 8px;
+    transition: all 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+#add-btn {
+    background: #a6d8b0;
+    color: #fff;
+}
+
+#add-btn:hover {
+    background: #4f956c;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+ul { list-style: none; padding: 0; }
+
+li {
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #f9f9f9;
+    border-left: 4px solid #d4af37;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(160, 160, 160, 0.05);
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+li .card-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    color: #4f956c;
+}
+
+li .card-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    margin-top: 10px;
+    color: #555;
+}
+
+li.active .card-body { max-height: 300px; }
+
+li .card-body button {
+    margin-top: 8px;
+    margin-right: 5px;
+    background: #d4af37;
+    color: #fff;
+    transition: all 0.3s ease, transform 0.2s ease;
+}
+
+li .card-body button:hover {
+    background: #b08c4f;
+    transform: scale(1.05);
+}
+
+li .card-body .delete-btn {
+    background: #f5c6b0;
+    color: #5a1e0e;
+}
+
+li .card-body .delete-btn:hover {
+    background: #f08060;
+    transform: scale(1.05);
+}
